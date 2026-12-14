@@ -40,6 +40,6 @@ I hold an engineering degree in **Computer Science and Networks** from EMSI and 
 
 ## GitHub activity
 
-![GitHub contribution statistics and weekly activity](assets/activity.svg)
+![Animated contribution snake and weekly public GitHub activity](assets/activity.svg?v=2)
 
 ![Profile views](https://komarev.com/ghpvc/?username=isabiressaad&color=126960&style=flat&label=Profile+views)
