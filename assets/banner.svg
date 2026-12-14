@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268">
+<defs>
+<linearGradient id="bg"><stop stop-color="#071420"/><stop offset="1" stop-color="#162448"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#5ef5d2"/><stop offset="1" stop-color="#9981ff"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#93adff" opacity=".24"/></pattern>
+<clipPath id="type"><rect width="600" height="250"/></clipPath>
+<style>
+@media (prefers-reduced-motion:no-preference){
+#type rect{animation:write 7s steps(34) infinite}
+@keyframes write{0%{width:47px}38%,93%{width:517px}100%{width:47px}}
+}
+</style>
+</defs>
+<rect width="1000" height="268" rx="20" fill="url(#bg)"/>
+<rect x="590" width="410" height="268" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif">
+<circle cx="54" cy="51" r="5" fill="#64f3cf"/>
+<text x="72" y="56" font-size="15" letter-spacing="3" fill="#b6c9e4">CASABLANCA / MOROCCO</text>
+<text x="44" y="132" font-size="76" font-weight="700" letter-spacing="-3" fill="#f5faff">Sabir Essaad</text>
+<text x="48" y="174" font-size="28" fill="#becffe">AI &amp; Automation Engineer</text>
+<text x="48" y="224" clip-path="url(#type)" font-family="monospace" font-size="21" fill="#69f8d6">&gt; I build agents that use tools._</text>
+</g>
+<g transform="translate(788 134)" stroke="url(#ink)" fill="none" stroke-width="1.6">
+<ellipse rx="153" ry="58" transform="rotate(0) scale(1)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(5) scale(0.992)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(10) scale(0.984)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(15) scale(0.976)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(20) scale(0.968)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(25) scale(0.96)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(30) scale(0.952)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(35) scale(0.944)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(40) scale(0.936)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(45) scale(0.928)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(50) scale(0.92)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(55) scale(0.912)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(60) scale(0.904)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(65) scale(0.896)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(70) scale(0.888)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(75) scale(0.88)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(80) scale(0.872)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(85) scale(0.864)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(90) scale(0.856)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(95) scale(0.848)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(100) scale(0.84)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(105) scale(0.832)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(110) scale(0.824)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(115) scale(0.816)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(120) scale(0.808)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(125) scale(0.8)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(130) scale(0.792)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(135) scale(0.784)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(140) scale(0.776)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(145) scale(0.768)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(150) scale(0.76)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(155) scale(0.752)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(160) scale(0.744)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(165) scale(0.736)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(170) scale(0.728)" opacity=".74"/>
+<ellipse rx="153" ry="58" transform="rotate(175) scale(0.72)" opacity=".74"/>
+</g><circle cx="788" cy="134" r="12" fill="#70ffdc"/></svg>
