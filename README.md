@@ -1,40 +1,33 @@
-[![Sabir Essaad • AI and Automation Engineer based in Casablanca](assets/banner.svg)](https://sabiressaad.com)
-
-<p align="center"><a href="https://sabiressaad.com/work"><b>View my projects</b></a>　 ·　 <a href="https://www.linkedin.com/in/sabiressaad/">LinkedIn</a>　 ·　 <a href="mailto:sabiressaad24@gmail.com">Email me</a></p>
+![Sabir Essaad • AI and Automation Engineer](assets/banner.svg)
 
 <h3 align="center">AI &amp; Automation Engineer · Full-Stack Developer</h3>
+<p align="center"><a href="https://www.linkedin.com/in/sabiressaad/">LinkedIn</a>　 ·　 <a href="mailto:sabiressaad24@gmail.com">Email me</a></p>
 
-I build **AI agents and full-stack applications** in Casablanca, Morocco. My work ranges from assistants that cite the exact page of a PDF to booking agents that check a calendar and confirm appointments over WhatsApp. I build the APIs, databases and interfaces behind those interactions.
+I’m a computer science and networks engineer with a background in artificial intelligence. I work across backend services, web interfaces and AI integration, with a focus on API design, automated testing and software quality.
 
-**Open to engineering roles and freelance projects.** [Tell me about your team or a workflow you want to automate →](mailto:sabiressaad24@gmail.com)
+**Open to engineering roles and freelance work.** I speak Arabic, French and English.
 
-## AI demos
+## Experience
 
-- **RAG Document Chatbot** answers questions about PDFs, text and Markdown files. It cites its sources and tells you when the answer is missing. You can run it locally with Ollama, ChromaDB and Streamlit.
-- **WhatsApp Booking Agent** uses Python and tool calling to check available time slots and book an appointment in the same conversation.
-
-## Professional projects
-
-| Company | What I built | Technologies |
+| Period | Organization | Focus |
 | :--- | :--- | :--- |
-| **Orchedia** | A test automation platform for banking applications that uses generative AI. | React, PostgreSQL |
-| **XAI** | A real estate platform where buyers can browse listings and explore properties in 3D. | Angular, Three.js, Java |
-| **Norsys** | An HR application that helps recruiters rank candidates by how closely they match a role. | Python, Django, React |
-| **RIDA ANIS** | An inventory application for tracking products and stock levels. | PHP, MySQL |
+| Sep 2026 – Present | **Digi Eye** | AI automation and API integration |
+| Feb – Jul 2026 | **Orchedia** | Software engineering and test automation |
+| Aug – Sep 2025 | **XAI** | AI and full-stack development |
+| Jul – Aug 2025 | **Norsys** | Full-stack development and machine learning |
+| Jul – Aug 2024 | **RIDA ANIS** | Full-stack development |
 
-[Explore all projects on my portfolio →](https://sabiressaad.com/work)
-
-## Tech stack
+## Technical skills
 
 ![Python, React, Angular, Next.js, Tailwind CSS, Java, Spring, Django, PostgreSQL, MySQL, Docker, Git and GitHub Actions](https://skillicons.dev/icons?i=python,react,angular,nextjs,tailwind,java,spring,django,postgres,mysql,docker,git,githubactions&perline=13)
 
 | Area | Tools and techniques |
 | :--- | :--- |
-| **AI & automation** | Python, RAG, tool calling, ChromaDB, Ollama, n8n |
-| **Frontend** | React, Next.js, Angular, Tailwind CSS, Three.js |
-| **Backend** | Java, Spring Boot, Django, PHP |
-| **Databases** | PostgreSQL, MySQL |
-| **DevOps** | Docker, Git, GitHub Actions |
+| **AI & automation** | Python, Langflow, MCP, machine learning |
+| **Backend** | Java, Spring Boot, TypeScript, NestJS, Django, FastAPI |
+| **Frontend** | React, Next.js, Angular, Tailwind CSS |
+| **Databases** | PostgreSQL, MongoDB, MySQL |
+| **DevOps & testing** | Docker, Kubernetes, Jenkins, Git, JUnit, pytest, Selenium |
 
 ## Education & certifications
 
